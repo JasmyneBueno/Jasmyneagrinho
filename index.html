@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pecuária Leiteira Sustentável | Confinamento de Alta Performance</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Barra de Acessibilidade -->
+    <div class="accessibility-bar" role="complementary" aria-label="Controles de Acessibilidade">
+        <button id="btn-decrease" aria-label="Diminuir tamanho do texto">A-</button>
+        <button id="btn-increase" aria-label="Aumentar tamanho do texto">A+</button>
+        <button id="btn-contrast" aria-label="Alternar alto contraste">Alto Contraste</button>
+    </div>
+
+    <!-- Header / Navbar -->
+    <header class="main-header">
+        <div class="header-container">
+            <a href="#" class="logo">Agro<span class="highlight">Sustentável</span></a>
+            <a href="#cta-section" class="btn-primary header-btn">Falar com Consultor</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-container">
+            <span class="tagline">PRODUTIVIDADE E FUTURO</span>
+            <h1>Lucratividade Máxima na Pecuária Leiteira de Confinamento</h1>
+            <p>Produza até 40% mais leite por hectare utilizando o sistema de confinamento intensivo sustentável, com total controle ambiental, eficiência alimentar e bem-estar animal.</p>
+            <div class="hero-actions">
+                <a href="#cta-section" class="btn-primary">Quero Otimizar Minha Produção</a>
+                <a href="#benefits-section" class="btn-secondary">Conhecer o Método</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Benefícios (Grid) -->
+    <section id="benefits-section" class="benefits-section">
+        <div class="section-container">
+            <h2 class="section-title">Os Pilares do Confinamento Sustentável</h2>
+            <p class="section-subtitle">Como alinhar alta densidade produtiva com as exigências ambientais modernas.</p>
+            
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="card-icon" aria-hidden="true">📊</div>
+                    <h3>Eficiência Alimentar Computadorizada</h3>
+                    <p>Redução do desperdício de ração através de dietas formuladas com precisão milimétrica, resultando em menor emissão de metano por litro produzido.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="card-icon" aria-hidden="true">💧</div>
+                    <h3>Gestão de Resíduos e Biogás</h3>
+                    <p>Transforme os dejetos do rebanho em biofertilizantes ricos e energia limpa para a sua propriedade, zerando o passivo ambiental.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="card-icon" aria-hidden="true">🐄</div>
+                    <h3>Bem-Estar Animal Avançado</h3>
+                    <p>Instalações modernas com controle térmico, ventilação correta e camas confortáveis que eliminam o estresse do rebanho e aumentam a imunidade.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Depoimentos / Prova Social (Carrossel Dinâmico) -->
+    <section class="testimonials-section">
+        <div class="section-container">
+            <h2 class="section-title">Resultados Reais no Campo</h2>
+            <div class="carousel-wrapper">
+                <div id="carousel-container" class="carousel-container">
+                    <!-- Injetado dinamicamente via JS -->
+                </div>
+                <div class="carousel-controls">
+                    <button id="prev-slide" aria-label="Depoimento anterior">❮</button>
+                    <button id="next-slide" aria-label="Próximo depoimento">❯</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Perguntas Frequentes (Acordeão Dinâmico) -->
+    <section class="faq-section">
+        <div class="section-container">
+            <h2 class="section-title">Dúvidas Frequentes sobre o Confinamento</h2>
+            <div id="faq-accordion" class="faq-accordion">
+                <!-- Injetado dinamicamente via JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Chamada para Ação Final (CTA) -->
+    <section id="cta-section" class="cta-section">
+        <div class="cta-container">
+            <h2>Pronto para transformar a sua realidade produtiva?</h2>
+            <p>Fale agora mesmo com a nossa equipe de engenheiros agrônomos e veterinários especialistas para desenhar o plano de transição do seu rebanho.</p>
+            <form class="cta-form" id="lead-form">
+                <div class="form-group">
+                    <input type="text" placeholder="Seu nome completo" required aria-label="Seu nome completo">
+                </div>
+                <div class="form-group">
+                    <input type="email" placeholder="Seu melhor e-mail" required aria-label="Seu melhor e-mail">
+                </div>
+                <div class="form-group">
+                    <input type="tel" placeholder="Seu WhatsApp com DDD" required aria-label="Seu WhatsApp com DDD">
+                </div>
+                <button type="submit" class="btn-primary btn-block">Agendar Diagnóstico Gratuito</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-container">
+            <p>&copy; 2026 AgroSustentável Engenharia Pecuária. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
